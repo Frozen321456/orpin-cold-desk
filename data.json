@@ -1,13 +1,40 @@
 {
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-28",
   "month": {
-    "sent": 272,
+    "sent": 274,
     "replies": 1,
     "positive": 0,
-    "followUps": 202,
+    "followUps": 203,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-11-28",
+      "business": "Hello Beautiful Boutique Medspa",
+      "city": "Raleigh, NC",
+      "category": "salon",
+      "email": "info@hellobeautifulraleigh.com",
+      "note": "Established 2014, 142+ 5.0 Google reviews, RN-led injectables/facial balancing, site functional but mobile booking path can improve",
+      "status": "sent"
+    },
+    {
+      "date": "2026-11-28",
+      "business": "Luxe Med Spa Aesthetics",
+      "city": "Orlando, FL",
+      "category": "salon",
+      "email": "info@luxemedspaaesthetics.com",
+      "note": "Multi-service team (ARNP injectors), strong local demand, injectables/wellness, site has booking but mobile conversion opportunity",
+      "status": "sent"
+    },
+    {
+      "date": "2026-11-28",
+      "business": "Gray Aesthetics",
+      "city": "Cockeysville, MD",
+      "category": "salon",
+      "email": "info@grayaesthetics.com",
+      "note": "Follow-up on previous thread",
+      "status": "follow-up"
+    },
     {
       "date": "2026-11-27",
       "business": "Remarkable Aesthetics",
@@ -92,7 +119,7 @@
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 57, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 168, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 170, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
