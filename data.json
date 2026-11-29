@@ -1,13 +1,49 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "month": {
-    "sent": 274,
+    "sent": 278,
     "replies": 1,
     "positive": 0,
     "followUps": 203,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-11-29",
+      "business": "The Palm Medspa + Wellness",
+      "city": "Orlando, FL",
+      "category": "salon",
+      "email": "info@thepalmmedspa.com",
+      "note": "Multi-ARNP team, injectables/lasers/wellness, Vagaro booking, site functional but mobile conversion opportunity for high-intent traffic",
+      "status": "sent"
+    },
+    {
+      "date": "2026-11-29",
+      "business": "Joslin Medical Spa",
+      "city": "Georgetown, TX",
+      "category": "salon",
+      "email": "Info@joslinmedicalspa.com",
+      "note": "140+ 5-star reviews, RN-led with 80+ years combined exp, affiliated Thompson Plastic Surgery, external booking, mobile trust/results path can improve",
+      "status": "sent"
+    },
+    {
+      "date": "2026-11-29",
+      "business": "About Kitchen & Bath",
+      "city": "Lauderhill, FL",
+      "category": "service",
+      "email": "info@akbpros.com",
+      "note": "175+ Google reviews, 20+ years, multi-location showroom/workshop with in-house fabrication, site more catalog than conversion-focused for high-value projects",
+      "status": "sent"
+    },
+    {
+      "date": "2026-11-29",
+      "business": "Premier Kitchen and Bath",
+      "city": "Mesa, AZ",
+      "category": "service",
+      "email": "info@premierkitchenandbath.com",
+      "note": "Since 1994 design-build, multi-showroom (Mesa+Scottsdale), licensed in-house crews, strong reputation, site can better highlight results and streamline mobile consultation path",
+      "status": "sent"
+    },
     {
       "date": "2026-11-28",
       "business": "Hello Beautiful Boutique Medspa",
@@ -79,47 +115,11 @@
       "email": "doug@regalbathandkitchens.com",
       "note": "Opt-out: Please do not contact me anymore",
       "status": "opt-out"
-    },
-    {
-      "date": "2026-11-26",
-      "business": "Shulmen Construction LA",
-      "city": "Los Angeles, CA",
-      "category": "service",
-      "email": "info@shulmen.com",
-      "note": "Licensed CSLB #1077837 kitchen/remodel GC, strong multi-platform reviews (1000+ claimed), high-value projects, site functional but more brochure than conversion-focused for estimates",
-      "status": "sent"
-    },
-    {
-      "date": "2026-11-26",
-      "business": "Boro Health Wellness Spa",
-      "city": "Murfreesboro, TN",
-      "category": "salon",
-      "email": "hello@borohealthwellnessspa.com",
-      "note": "Established wellness/medspa with active social and booking, organic modern positioning, thin web presence beyond booking tool",
-      "status": "sent"
-    },
-    {
-      "date": "2026-11-26",
-      "business": "Gray Aesthetics",
-      "city": "Cockeysville, MD",
-      "category": "salon",
-      "email": "info@grayaesthetics.com",
-      "note": "NP-led luxury medspa, injectables/PRF/weight loss, strong social/local features, Vagaro booking, site basic for mobile trust and results",
-      "status": "sent"
-    },
-    {
-      "date": "2026-11-26",
-      "business": "SpaGo MedSpa",
-      "city": "Erie, PA",
-      "category": "salon",
-      "email": "masciamd@spagoerie.com",
-      "note": "Physician-led (MD owner) multi-service lasers/body/weight loss/IV, established, Vagaro + site with basic mobile feel",
-      "status": "sent"
     }
   ],
   "byCategory": [
-    { "name": "Service / Trades", "key": "service", "sent": 57, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 170, "replies": 0 },
+    { "name": "Service / Trades", "key": "service", "sent": 59, "replies": 1 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 172, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
