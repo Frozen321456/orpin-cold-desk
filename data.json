@@ -1,13 +1,22 @@
 {
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "month": {
-    "sent": 278,
+    "sent": 279,
     "replies": 1,
     "positive": 0,
     "followUps": 203,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-11-30",
+      "business": "Phoenix MedSpa",
+      "city": "Lutz, FL",
+      "category": "salon",
+      "email": "hello@phoenixmedspafl.com",
+      "note": "Vagaro booking + basic Squarespace site, focus on skin of color treatments, mobile conversion opportunity for high-intent traffic",
+      "status": "sent"
+    },
     {
       "date": "2026-11-29",
       "business": "The Palm Medspa + Wellness",
@@ -119,7 +128,7 @@
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 59, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 172, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 173, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
