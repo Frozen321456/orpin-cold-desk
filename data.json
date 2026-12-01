@@ -1,13 +1,22 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "month": {
-    "sent": 279,
+    "sent": 280,
     "replies": 1,
     "positive": 0,
     "followUps": 203,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-01",
+      "business": "Timeless Kitchen & Bath",
+      "city": "Colorado Springs, CO",
+      "category": "service",
+      "email": "info@timelesskandb.com",
+      "note": "Licensed contractor (ID 26416), veteran-owned, team for kitchen/bath remodels + LVP, 12+ Google reviews, site has galleries but mobile consultation path can improve for high-value projects",
+      "status": "sent"
+    },
     {
       "date": "2026-11-30",
       "business": "Phoenix MedSpa",
@@ -127,7 +136,7 @@
     }
   ],
   "byCategory": [
-    { "name": "Service / Trades", "key": "service", "sent": 59, "replies": 1 },
+    { "name": "Service / Trades", "key": "service", "sent": 60, "replies": 1 },
     { "name": "Salon / Barber", "key": "salon", "sent": 173, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
