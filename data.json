@@ -1,13 +1,40 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "month": {
-    "sent": 280,
+    "sent": 283,
     "replies": 1,
     "positive": 0,
     "followUps": 203,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-02",
+      "business": "I-4 Kitchen and Bath",
+      "city": "Orlando, FL",
+      "category": "service",
+      "email": "customerservice@i4kb.com",
+      "note": "16 years, largest showroom in Orlando, 178+ reviews, licensed team, site leads with form over mobile project galleries",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-02",
+      "business": "JAG Medical Spa",
+      "city": "Summerville, SC",
+      "category": "salon",
+      "email": "jagmedical@jagmedicalspa.com",
+      "note": "MD/NP husband-wife team, 3 locations, 300+ reviews, Vagaro/site booking can better highlight providers and multi-loc flow",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-02",
+      "business": "Joslin Medical Spa",
+      "city": "Georgetown, TX",
+      "category": "salon",
+      "email": "info@joslinmedicalspa.com",
+      "note": "Re-sent after prior 11/29 contact; 140+ reviews, team, Vagaro booking, text-heavy site",
+      "status": "sent"
+    },
     {
       "date": "2026-12-01",
       "business": "Timeless Kitchen & Bath",
@@ -136,8 +163,8 @@
     }
   ],
   "byCategory": [
-    { "name": "Service / Trades", "key": "service", "sent": 60, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 173, "replies": 0 },
+    { "name": "Service / Trades", "key": "service", "sent": 61, "replies": 1 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 175, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
