@@ -1,13 +1,40 @@
 {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "month": {
-    "sent": 283,
+    "sent": 286,
     "replies": 1,
     "positive": 0,
     "followUps": 203,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-03",
+      "business": "The Indy Medical Aesthetics & Wellness",
+      "city": "Cleveland, OH",
+      "category": "salon",
+      "email": "seana@beindy.com",
+      "note": "Boutique med spa, Dr. Seana Rutherford NP-led team, injectables/hormone/IV/wellness, 50+ Google reviews, Vagaro booking, basic site",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-03",
+      "business": "Aspire Medical Spa",
+      "city": "Denver, CO",
+      "category": "salon",
+      "email": "info@denvermedispa.com",
+      "note": "3 locations (Edgewater/Arvada/RiNo), team of nurses/estheticians, 120+ reviews, memberships, Vagaro booking",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-03",
+      "business": "Golden Heights Remodeling",
+      "city": "Bay Area, CA",
+      "category": "service",
+      "email": "info@goldenheightsremodeling.com",
+      "note": "Licensed GC #1068868, multi-office (Concord/SF), 185 reviews, 20+ years kitchen/bath/ADU, site conversion opportunity",
+      "status": "sent"
+    },
     {
       "date": "2026-12-02",
       "business": "I-4 Kitchen and Bath",
@@ -163,8 +190,8 @@
     }
   ],
   "byCategory": [
-    { "name": "Service / Trades", "key": "service", "sent": 61, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 175, "replies": 0 },
+    { "name": "Service / Trades", "key": "service", "sent": 62, "replies": 1 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 177, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
