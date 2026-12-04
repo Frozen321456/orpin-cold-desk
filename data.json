@@ -1,13 +1,22 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "month": {
-    "sent": 286,
+    "sent": 287,
     "replies": 1,
     "positive": 0,
     "followUps": 203,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-04",
+      "business": "Cali Bath and Kitchen",
+      "city": "San Diego, CA",
+      "category": "service",
+      "email": "calibathandkitchen@gmail.com",
+      "note": "Licensed GC #1022034, family-owned, 58+ Yelp/Google reviews 4.8-5.0, in-house crew for kitchen/bath/ADU, site conversion opportunity on mobile",
+      "status": "sent"
+    },
     {
       "date": "2026-12-03",
       "business": "The Indy Medical Aesthetics & Wellness",
@@ -190,7 +199,7 @@
     }
   ],
   "byCategory": [
-    { "name": "Service / Trades", "key": "service", "sent": 62, "replies": 1 },
+    { "name": "Service / Trades", "key": "service", "sent": 63, "replies": 1 },
     { "name": "Salon / Barber", "key": "salon", "sent": 177, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
