@@ -1,13 +1,22 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "month": {
-    "sent": 290,
+    "sent": 291,
     "replies": 1,
     "positive": 0,
     "followUps": 203,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-06",
+      "business": "Aesthetic Artistry Med Spa",
+      "city": "Indianapolis, IN",
+      "category": "salon",
+      "email": "aestheticartistryindy@gmail.com",
+      "note": "Team of RNs (Jaimie Tye owner), injectables/lasers/skincare, 40+ reviews, Linktree + Vagaro booking, weak branded homepage",
+      "status": "sent"
+    },
     {
       "date": "2026-12-05",
       "business": "SOesthetic Med Spa",
@@ -34,20 +43,11 @@
       "email": "info@mykitchenandbath.com",
       "note": "Multi-showroom (Herndon/Vienna/Alexandria), Class A licensed since 1994, 500+ reviews, site solid but mobile project/consultation path can improve",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-04",
-      "business": "Cali Bath and Kitchen",
-      "city": "San Diego, CA",
-      "category": "service",
-      "email": "calibathandkitchen@gmail.com",
-      "note": "Licensed GC #1022034, family-owned, 58+ Yelp/Google reviews 4.8-5.0, in-house crew for kitchen/bath/ADU, site conversion opportunity on mobile",
-      "status": "sent"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 64, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 179, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 180, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
