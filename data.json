@@ -1,13 +1,31 @@
 {
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "month": {
-    "sent": 291,
+    "sent": 293,
     "replies": 1,
     "positive": 0,
-    "followUps": 203,
+    "followUps": 206,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-07",
+      "business": "Arizona Medical Medspa",
+      "city": "Scottsdale, AZ",
+      "category": "salon",
+      "email": "shuree@arizonamobilemedicine.com",
+      "note": "PA-C Shuree Ohlemann (22+ yrs), Botox/fillers/laser/weight loss, 5-star Google, Vagaro booking, basic text-heavy site",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-07",
+      "business": "Sonoran Aesthetics & Wellness",
+      "city": "Phoenix, AZ",
+      "category": "salon",
+      "email": "contact@sonoranaesthetics.com",
+      "note": "Boutique medspa (Lisa Robbins owner), injectables/weight loss/facials, Vagaro booking, site lists services but weak team/results highlight",
+      "status": "sent"
+    },
     {
       "date": "2026-12-06",
       "business": "Aesthetic Artistry Med Spa",
@@ -24,7 +42,7 @@
       "category": "salon",
       "email": "amy@soestheticmedspa.com",
       "note": "NP-led (Amy Connolly, 23+ yrs nursing), injectables/skin/weight loss, Vagaro booking, site functional but mobile conversion opportunity",
-      "status": "sent"
+      "status": "follow-up"
     },
     {
       "date": "2026-12-05",
@@ -33,7 +51,7 @@
       "category": "salon",
       "email": "masciamd@spagoerie.com",
       "note": "Physician-led (Dr. Kimberly Mascia MD), advanced lasers/wellness/IV, Vagaro booking, site has info but booking separation on mobile",
-      "status": "sent"
+      "status": "follow-up"
     },
     {
       "date": "2026-12-05",
@@ -42,12 +60,12 @@
       "category": "service",
       "email": "info@mykitchenandbath.com",
       "note": "Multi-showroom (Herndon/Vienna/Alexandria), Class A licensed since 1994, 500+ reviews, site solid but mobile project/consultation path can improve",
-      "status": "sent"
+      "status": "follow-up"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 64, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 180, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 182, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
