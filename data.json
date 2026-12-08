@@ -1,13 +1,40 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "month": {
-    "sent": 293,
+    "sent": 296,
     "replies": 1,
     "positive": 0,
     "followUps": 206,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-08",
+      "business": "Skinfinity Medspa",
+      "city": "Gilbert, AZ",
+      "category": "salon",
+      "email": "skinfinityaz@outlook.com",
+      "note": "Team of injectors/laser techs/estheticians, 140+ reviews, Vagaro/azskinandbody.com site, injectables/lasers/body contouring/weight loss since 2022, text-heavy mobile booking",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-08",
+      "business": "MedChic Aesthetics",
+      "city": "Fort Lauderdale, FL",
+      "category": "salon",
+      "email": "info@medchicfl.com",
+      "note": "NP-led (Tanya Grobman APRN 20+ yrs), injectables/CoolPeel/HRT/weight loss, Vagaro + basic text site, limited visual results",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-08",
+      "business": "Bulldog Kitchen & Bath",
+      "city": "Chandler, AZ",
+      "category": "service",
+      "email": "Info.bulldogdesignbuild@gmail.com",
+      "note": "Licensed since ~2007, 4.9 stars ~30 Google reviews, full kitchen/bath remodels, site needs better project photo/consultation path on mobile",
+      "status": "sent"
+    },
     {
       "date": "2026-12-07",
       "business": "Arizona Medical Medspa",
@@ -34,38 +61,11 @@
       "email": "aestheticartistryindy@gmail.com",
       "note": "Team of RNs (Jaimie Tye owner), injectables/lasers/skincare, 40+ reviews, Linktree + Vagaro booking, weak branded homepage",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-05",
-      "business": "SOesthetic Med Spa",
-      "city": "Charlotte, NC",
-      "category": "salon",
-      "email": "amy@soestheticmedspa.com",
-      "note": "NP-led (Amy Connolly, 23+ yrs nursing), injectables/skin/weight loss, Vagaro booking, site functional but mobile conversion opportunity",
-      "status": "follow-up"
-    },
-    {
-      "date": "2026-12-05",
-      "business": "SpaGo MedSpa",
-      "city": "Erie, PA",
-      "category": "salon",
-      "email": "masciamd@spagoerie.com",
-      "note": "Physician-led (Dr. Kimberly Mascia MD), advanced lasers/wellness/IV, Vagaro booking, site has info but booking separation on mobile",
-      "status": "follow-up"
-    },
-    {
-      "date": "2026-12-05",
-      "business": "My Kitchen and Bath",
-      "city": "Herndon, VA",
-      "category": "service",
-      "email": "info@mykitchenandbath.com",
-      "note": "Multi-showroom (Herndon/Vienna/Alexandria), Class A licensed since 1994, 500+ reviews, site solid but mobile project/consultation path can improve",
-      "status": "follow-up"
     }
   ],
   "byCategory": [
-    { "name": "Service / Trades", "key": "service", "sent": 64, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 182, "replies": 0 },
+    { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 184, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
