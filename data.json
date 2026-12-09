@@ -1,13 +1,31 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "month": {
-    "sent": 296,
+    "sent": 298,
     "replies": 1,
     "positive": 0,
     "followUps": 206,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-09",
+      "business": "Advanced Medical Spa",
+      "city": "Peoria, AZ",
+      "category": "salon",
+      "email": "Advancedbeautyspallc@gmail.com",
+      "note": "Laser/facials/weight loss/TRT, Vagaro booking + basic GoDaddy site, limited visual results, team services",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-09",
+      "business": "Vida Bella Med Spa",
+      "city": "Glendale, AZ",
+      "category": "salon",
+      "email": "hello@vidabellamedspa.com",
+      "note": "Owner aesthetician Devona + NP Kelci, 200+ Google reviews, injectables/weight loss/body contouring, text-heavy site with PatientNow booking",
+      "status": "sent"
+    },
     {
       "date": "2026-12-08",
       "business": "Skinfinity Medspa",
@@ -43,29 +61,11 @@
       "email": "shuree@arizonamobilemedicine.com",
       "note": "PA-C Shuree Ohlemann (22+ yrs), Botox/fillers/laser/weight loss, 5-star Google, Vagaro booking, basic text-heavy site",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-07",
-      "business": "Sonoran Aesthetics & Wellness",
-      "city": "Phoenix, AZ",
-      "category": "salon",
-      "email": "contact@sonoranaesthetics.com",
-      "note": "Boutique medspa (Lisa Robbins owner), injectables/weight loss/facials, Vagaro booking, site lists services but weak team/results highlight",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-06",
-      "business": "Aesthetic Artistry Med Spa",
-      "city": "Indianapolis, IN",
-      "category": "salon",
-      "email": "aestheticartistryindy@gmail.com",
-      "note": "Team of RNs (Jaimie Tye owner), injectables/lasers/skincare, 40+ reviews, Linktree + Vagaro booking, weak branded homepage",
-      "status": "sent"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 184, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 186, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
