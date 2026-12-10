@@ -1,13 +1,40 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "month": {
-    "sent": 298,
+    "sent": 301,
     "replies": 1,
     "positive": 0,
-    "followUps": 206,
+    "followUps": 209,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-10",
+      "business": "Joslin Medical Spa",
+      "city": "Georgetown, TX",
+      "category": "salon",
+      "email": "Info@joslinmedicalspa.com",
+      "note": "Team with 80+ yrs combined experience, 140+ reviews, natural injectables/lasers, text-heavy site + Vagaro booking",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-10",
+      "business": "Aesthetic District Medspa",
+      "city": "Orlando, FL",
+      "category": "salon",
+      "email": "info@districtmedspa.com",
+      "note": "Multi-location team led by Christopher Cotto, strong reviews, Vagaro + main site with Linktree elements",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-10",
+      "business": "Glow Medical Aesthetics & Wellness",
+      "city": "Prescott, AZ",
+      "category": "salon",
+      "email": "glowprescott@gmail.com",
+      "note": "NP-led (Nicole 20+ yrs), ~65 Google reviews 4.9 stars, injectables/lasers/wellness, basic Wix-style site + Vagaro",
+      "status": "sent"
+    },
     {
       "date": "2026-12-09",
       "business": "Advanced Medical Spa",
@@ -34,38 +61,11 @@
       "email": "skinfinityaz@outlook.com",
       "note": "Team of injectors/laser techs/estheticians, 140+ reviews, Vagaro/azskinandbody.com site, injectables/lasers/body contouring/weight loss since 2022, text-heavy mobile booking",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-08",
-      "business": "MedChic Aesthetics",
-      "city": "Fort Lauderdale, FL",
-      "category": "salon",
-      "email": "info@medchicfl.com",
-      "note": "NP-led (Tanya Grobman APRN 20+ yrs), injectables/CoolPeel/HRT/weight loss, Vagaro + basic text site, limited visual results",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-08",
-      "business": "Bulldog Kitchen & Bath",
-      "city": "Chandler, AZ",
-      "category": "service",
-      "email": "Info.bulldogdesignbuild@gmail.com",
-      "note": "Licensed since ~2007, 4.9 stars ~30 Google reviews, full kitchen/bath remodels, site needs better project photo/consultation path on mobile",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-07",
-      "business": "Arizona Medical Medspa",
-      "city": "Scottsdale, AZ",
-      "category": "salon",
-      "email": "shuree@arizonamobilemedicine.com",
-      "note": "PA-C Shuree Ohlemann (22+ yrs), Botox/fillers/laser/weight loss, 5-star Google, Vagaro booking, basic text-heavy site",
-      "status": "sent"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 186, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 189, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
