@@ -1,13 +1,58 @@
 {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "month": {
-    "sent": 301,
+    "sent": 306,
     "replies": 1,
     "positive": 0,
-    "followUps": 209,
+    "followUps": 211,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-11",
+      "business": "Muse Modern Med Spa",
+      "city": "Whitehall, PA",
+      "category": "salon",
+      "email": "musemodernmedspa@gmail.com",
+      "note": "226+ Google reviews, laser/skin/facials, Vagaro + Linktree only, strong local demand",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-11",
+      "business": "Gray Aesthetics Med Spa",
+      "city": "Cockeysville, MD",
+      "category": "salon",
+      "email": "info@grayaesthetics.com",
+      "note": "NP-owned by Reena Gray (recognized Facial Balancing), injectables/PRF, Vagaro booking + light site, good reviews",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-11",
+      "business": "Ocean Med Spa",
+      "city": "La Grange, IL",
+      "category": "salon",
+      "email": "Info@ocean-medspa.com",
+      "note": "12+ years, weight loss (Semaglutide) + aesthetics, ~30-40 reviews, Vagaro-heavy site",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-11",
+      "business": "SOesthetic Med Spa",
+      "city": "Charlotte, NC",
+      "category": "salon",
+      "email": "amy@soestheticmedspa.com",
+      "note": "NP-led (Amy Connolly), injectables/skin treatments, Linktree + Vagaro + site, established boutique",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-11",
+      "business": "SpaGo MedSpa",
+      "city": "Erie, PA",
+      "category": "salon",
+      "email": "masciamd@spagoerie.com",
+      "note": "Physician-led (Dr. Mascia MD), lasers/weight loss/body, Vagaro + Linktree, founded ~2017",
+      "status": "sent"
+    },
     {
       "date": "2026-12-10",
       "business": "Joslin Medical Spa",
@@ -42,7 +87,7 @@
       "category": "salon",
       "email": "Advancedbeautyspallc@gmail.com",
       "note": "Laser/facials/weight loss/TRT, Vagaro booking + basic GoDaddy site, limited visual results, team services",
-      "status": "sent"
+      "status": "follow-up"
     },
     {
       "date": "2026-12-09",
@@ -51,21 +96,12 @@
       "category": "salon",
       "email": "hello@vidabellamedspa.com",
       "note": "Owner aesthetician Devona + NP Kelci, 200+ Google reviews, injectables/weight loss/body contouring, text-heavy site with PatientNow booking",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-08",
-      "business": "Skinfinity Medspa",
-      "city": "Gilbert, AZ",
-      "category": "salon",
-      "email": "skinfinityaz@outlook.com",
-      "note": "Team of injectors/laser techs/estheticians, 140+ reviews, Vagaro/azskinandbody.com site, injectables/lasers/body contouring/weight loss since 2022, text-heavy mobile booking",
-      "status": "sent"
+      "status": "follow-up"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 189, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 194, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
