@@ -1,13 +1,49 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "month": {
-    "sent": 306,
+    "sent": 310,
     "replies": 1,
     "positive": 0,
     "followUps": 211,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-12",
+      "business": "Rogue Revitalize",
+      "city": "Medford, OR",
+      "category": "salon",
+      "email": "roguerevitalize@gmail.com",
+      "note": "300+ Google reviews 4.9, DNP-led veteran-owned, Botox/laser/HRT/weight loss, Vagaro + basic site",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-12",
+      "business": "Glamour Me Medical Spa",
+      "city": "Henderson, NV",
+      "category": "salon",
+      "email": "irena@glamourmemedspa.com",
+      "note": "80+ Google reviews 5.0, FNP-C Irena owner, injectables/lasers/facials, Vagaro + site with memberships",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-12",
+      "business": "CaptivatingU Med Spa",
+      "city": "West Chester / Fairfield, OH",
+      "category": "salon",
+      "email": "Info@CaptivatingUMedSpa.com",
+      "note": "100+ Google reviews, multi-location NP/doctor-led, injectables/lasers/weight loss, Vagaro + site",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-12",
+      "business": "Boutique Medspa",
+      "city": "Agawam / Boston, MA",
+      "category": "salon",
+      "email": "theboutiquemedspa@gmail.com",
+      "note": "RN founder Michelle, dual locations, Botox/fillers/laser, Vagaro + light site, solid local demand",
+      "status": "sent"
+    },
     {
       "date": "2026-12-11",
       "business": "Muse Modern Med Spa",
@@ -61,47 +97,11 @@
       "email": "Info@joslinmedicalspa.com",
       "note": "Team with 80+ yrs combined experience, 140+ reviews, natural injectables/lasers, text-heavy site + Vagaro booking",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-10",
-      "business": "Aesthetic District Medspa",
-      "city": "Orlando, FL",
-      "category": "salon",
-      "email": "info@districtmedspa.com",
-      "note": "Multi-location team led by Christopher Cotto, strong reviews, Vagaro + main site with Linktree elements",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-10",
-      "business": "Glow Medical Aesthetics & Wellness",
-      "city": "Prescott, AZ",
-      "category": "salon",
-      "email": "glowprescott@gmail.com",
-      "note": "NP-led (Nicole 20+ yrs), ~65 Google reviews 4.9 stars, injectables/lasers/wellness, basic Wix-style site + Vagaro",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-09",
-      "business": "Advanced Medical Spa",
-      "city": "Peoria, AZ",
-      "category": "salon",
-      "email": "Advancedbeautyspallc@gmail.com",
-      "note": "Laser/facials/weight loss/TRT, Vagaro booking + basic GoDaddy site, limited visual results, team services",
-      "status": "follow-up"
-    },
-    {
-      "date": "2026-12-09",
-      "business": "Vida Bella Med Spa",
-      "city": "Glendale, AZ",
-      "category": "salon",
-      "email": "hello@vidabellamedspa.com",
-      "note": "Owner aesthetician Devona + NP Kelci, 200+ Google reviews, injectables/weight loss/body contouring, text-heavy site with PatientNow booking",
-      "status": "follow-up"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 194, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 198, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
