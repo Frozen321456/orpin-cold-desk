@@ -1,13 +1,49 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "month": {
-    "sent": 310,
+    "sent": 314,
     "replies": 1,
     "positive": 0,
     "followUps": 211,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-13",
+      "business": "South Lake Med Spa",
+      "city": "South Lake Tahoe, CA",
+      "category": "salon",
+      "email": "info@southlakemedspatahoe.com",
+      "note": "75+ Google reviews 5.0, Vagaro booking + basic site, multi-service including aesthetics and body, JT provider",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-13",
+      "business": "Vivid Beauty Clinic",
+      "city": "Northglenn / Greenwood Village, CO",
+      "category": "salon",
+      "email": "info@vividthebeautyclinic.com",
+      "note": "270+ reviews, multi-location sisters-owned 9 years, injectables experts, Vagaro + site",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-13",
+      "business": "Aesthetics MedSpa",
+      "city": "Reno, NV",
+      "category": "salon",
+      "email": "support@aestheticsreno.com",
+      "note": "150+ reviews 4.8-5.0, 15 years Best Med Spa + Hall of Fame, owner Jasmine, Vagaro + site, established team",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-13",
+      "business": "Flow & Glow Wellness Med Spa",
+      "city": "Stateline / Tahoe, NV",
+      "category": "salon",
+      "email": "maggie@flowtahoe.com",
+      "note": "100+ 5-star reviews, 2500+ clients, Best of Tahoe #1 Med Spa, FNP-C owner Maggie, Vagaro booking",
+      "status": "sent"
+    },
     {
       "date": "2026-12-12",
       "business": "Rogue Revitalize",
@@ -61,47 +97,11 @@
       "email": "info@grayaesthetics.com",
       "note": "NP-owned by Reena Gray (recognized Facial Balancing), injectables/PRF, Vagaro booking + light site, good reviews",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-11",
-      "business": "Ocean Med Spa",
-      "city": "La Grange, IL",
-      "category": "salon",
-      "email": "Info@ocean-medspa.com",
-      "note": "12+ years, weight loss (Semaglutide) + aesthetics, ~30-40 reviews, Vagaro-heavy site",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-11",
-      "business": "SOesthetic Med Spa",
-      "city": "Charlotte, NC",
-      "category": "salon",
-      "email": "amy@soestheticmedspa.com",
-      "note": "NP-led (Amy Connolly), injectables/skin treatments, Linktree + Vagaro + site, established boutique",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-11",
-      "business": "SpaGo MedSpa",
-      "city": "Erie, PA",
-      "category": "salon",
-      "email": "masciamd@spagoerie.com",
-      "note": "Physician-led (Dr. Mascia MD), lasers/weight loss/body, Vagaro + Linktree, founded ~2017",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-10",
-      "business": "Joslin Medical Spa",
-      "city": "Georgetown, TX",
-      "category": "salon",
-      "email": "Info@joslinmedicalspa.com",
-      "note": "Team with 80+ yrs combined experience, 140+ reviews, natural injectables/lasers, text-heavy site + Vagaro booking",
-      "status": "sent"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 198, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 202, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
