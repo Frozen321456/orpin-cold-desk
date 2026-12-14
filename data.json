@@ -1,13 +1,58 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "month": {
-    "sent": 314,
+    "sent": 319,
     "replies": 1,
     "positive": 0,
-    "followUps": 211,
+    "followUps": 214,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-14",
+      "business": "Joslin Medical Spa",
+      "city": "Georgetown, TX",
+      "category": "salon",
+      "email": "info@joslinmedicalspa.com",
+      "note": "Boutique Georgetown TX, RN/NP team, 80+ yrs combined exp, Vagaro booking + basic site, injectables/RF/lasers + financing",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-14",
+      "business": "Solymar Med Spa",
+      "city": "San Antonio, TX",
+      "category": "salon",
+      "email": "solymarmedspa@gmail.com",
+      "note": "RN-led by Marysol (21yr trauma RN), 46+ 5.0 reviews, JaneApp + site, injectables/lasers/weight loss, bilingual",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-14",
+      "business": "Laguna Med Spa",
+      "city": "Parker, CO",
+      "category": "salon",
+      "email": "info@lagunamedspa.net",
+      "note": "$$$ Parker CO, owner Crystal, long-standing clients, Morpheus8/CO2/memberships/team, solid reviews",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-14",
+      "business": "Sweet Spot MediSpa",
+      "city": "Fort Myers / Punta Gorda, FL",
+      "category": "salon",
+      "email": "info@sweetspotmedispa.com",
+      "note": "Multi-location FL, APRN owner, Vagaro + site, established injectables/lasers/weight loss",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-14",
+      "business": "A|L Med Spa",
+      "city": "Greeley, CO",
+      "category": "salon",
+      "email": "almedspallc22@gmail.com",
+      "note": "56 5.0 reviews, Vagaro + site, facials/lasers/CO2, established local demand",
+      "status": "sent"
+    },
     {
       "date": "2026-12-13",
       "business": "South Lake Med Spa",
@@ -52,56 +97,11 @@
       "email": "roguerevitalize@gmail.com",
       "note": "300+ Google reviews 4.9, DNP-led veteran-owned, Botox/laser/HRT/weight loss, Vagaro + basic site",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-12",
-      "business": "Glamour Me Medical Spa",
-      "city": "Henderson, NV",
-      "category": "salon",
-      "email": "irena@glamourmemedspa.com",
-      "note": "80+ Google reviews 5.0, FNP-C Irena owner, injectables/lasers/facials, Vagaro + site with memberships",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-12",
-      "business": "CaptivatingU Med Spa",
-      "city": "West Chester / Fairfield, OH",
-      "category": "salon",
-      "email": "Info@CaptivatingUMedSpa.com",
-      "note": "100+ Google reviews, multi-location NP/doctor-led, injectables/lasers/weight loss, Vagaro + site",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-12",
-      "business": "Boutique Medspa",
-      "city": "Agawam / Boston, MA",
-      "category": "salon",
-      "email": "theboutiquemedspa@gmail.com",
-      "note": "RN founder Michelle, dual locations, Botox/fillers/laser, Vagaro + light site, solid local demand",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-11",
-      "business": "Muse Modern Med Spa",
-      "city": "Whitehall, PA",
-      "category": "salon",
-      "email": "musemodernmedspa@gmail.com",
-      "note": "226+ Google reviews, laser/skin/facials, Vagaro + Linktree only, strong local demand",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-11",
-      "business": "Gray Aesthetics Med Spa",
-      "city": "Cockeysville, MD",
-      "category": "salon",
-      "email": "info@grayaesthetics.com",
-      "note": "NP-owned by Reena Gray (recognized Facial Balancing), injectables/PRF, Vagaro booking + light site, good reviews",
-      "status": "sent"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 202, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 207, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
