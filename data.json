@@ -1,13 +1,49 @@
 {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "month": {
-    "sent": 319,
+    "sent": 323,
     "replies": 1,
     "positive": 0,
     "followUps": 214,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-15",
+      "business": "Touch of Sass",
+      "city": "Midland, TX",
+      "category": "salon",
+      "email": "info@touchofsasstexas.com",
+      "note": "60+ 5-star reviews, FNP-C owner Chrissy, multi-services (injectables/lasers/hormones/weight/IV), call-to-book site, established Permian Basin",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-15",
+      "business": "Dream Medspa",
+      "city": "Denver, CO",
+      "category": "salon",
+      "email": "denverdreammedspa@gmail.com",
+      "note": "200+ reviews 4.9, Vagaro + site, Morpheus8/IPL/injectables/PMU, established Cherry Creek area",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-15",
+      "business": "Advanced Medical Spa",
+      "city": "Peoria, AZ",
+      "category": "salon",
+      "email": "Advancedbeautyspallc@gmail.com",
+      "note": "Vagaro booking, body/laser/weight loss services, local presence + aesthetics training, growing",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-15",
+      "business": "Redbud Medical Spa",
+      "city": "Denver, CO",
+      "category": "salon",
+      "email": "service@redbudmedicalspa.com",
+      "note": "90+ reviews 4.7-4.9, RN providers (Tanna/Krista), injectables/facials, call/text booking focus",
+      "status": "sent"
+    },
     {
       "date": "2026-12-14",
       "business": "Joslin Medical Spa",
@@ -61,47 +97,11 @@
       "email": "info@southlakemedspatahoe.com",
       "note": "75+ Google reviews 5.0, Vagaro booking + basic site, multi-service including aesthetics and body, JT provider",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-13",
-      "business": "Vivid Beauty Clinic",
-      "city": "Northglenn / Greenwood Village, CO",
-      "category": "salon",
-      "email": "info@vividthebeautyclinic.com",
-      "note": "270+ reviews, multi-location sisters-owned 9 years, injectables experts, Vagaro + site",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-13",
-      "business": "Aesthetics MedSpa",
-      "city": "Reno, NV",
-      "category": "salon",
-      "email": "support@aestheticsreno.com",
-      "note": "150+ reviews 4.8-5.0, 15 years Best Med Spa + Hall of Fame, owner Jasmine, Vagaro + site, established team",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-13",
-      "business": "Flow & Glow Wellness Med Spa",
-      "city": "Stateline / Tahoe, NV",
-      "category": "salon",
-      "email": "maggie@flowtahoe.com",
-      "note": "100+ 5-star reviews, 2500+ clients, Best of Tahoe #1 Med Spa, FNP-C owner Maggie, Vagaro booking",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-12",
-      "business": "Rogue Revitalize",
-      "city": "Medford, OR",
-      "category": "salon",
-      "email": "roguerevitalize@gmail.com",
-      "note": "300+ Google reviews 4.9, DNP-led veteran-owned, Botox/laser/HRT/weight loss, Vagaro + basic site",
-      "status": "sent"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 207, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 211, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
