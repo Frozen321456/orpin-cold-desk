@@ -1,13 +1,40 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-17",
   "month": {
-    "sent": 323,
+    "sent": 326,
     "replies": 1,
     "positive": 0,
     "followUps": 214,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-17",
+      "business": "Glowholic",
+      "city": "Fairfax, VA",
+      "category": "salon",
+      "email": "info@glowholic.com",
+      "note": "Awards for Best Facial/Esthetician, memberships, Korean treatments + XERF, site + Vagaro booking, established Fairfax demand",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-17",
+      "business": "Modern Skin Aesthetics & Wellness",
+      "city": "Webster, TX",
+      "category": "salon",
+      "email": "modernskinhtx@gmail.com",
+      "note": "MD/PA-C led, injectables/PRP/weight loss, Vagaro + site, Houston area presence",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-17",
+      "business": "Skin Savvy Medical Aesthetics",
+      "city": "Covington, WA",
+      "category": "salon",
+      "email": "injectorchic@gmail.com",
+      "note": "RN specialist 20+ yrs exp (Yamilena), Vagaro-only booking page, injectables/skincare in Sola studios, ~15 reviews",
+      "status": "sent"
+    },
     {
       "date": "2026-12-15",
       "business": "Touch of Sass",
@@ -70,38 +97,11 @@
       "email": "info@lagunamedspa.net",
       "note": "$$$ Parker CO, owner Crystal, long-standing clients, Morpheus8/CO2/memberships/team, solid reviews",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-14",
-      "business": "Sweet Spot MediSpa",
-      "city": "Fort Myers / Punta Gorda, FL",
-      "category": "salon",
-      "email": "info@sweetspotmedispa.com",
-      "note": "Multi-location FL, APRN owner, Vagaro + site, established injectables/lasers/weight loss",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-14",
-      "business": "A|L Med Spa",
-      "city": "Greeley, CO",
-      "category": "salon",
-      "email": "almedspallc22@gmail.com",
-      "note": "56 5.0 reviews, Vagaro + site, facials/lasers/CO2, established local demand",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-13",
-      "business": "South Lake Med Spa",
-      "city": "South Lake Tahoe, CA",
-      "category": "salon",
-      "email": "info@southlakemedspatahoe.com",
-      "note": "75+ Google reviews 5.0, Vagaro booking + basic site, multi-service including aesthetics and body, JT provider",
-      "status": "sent"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 211, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 214, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
