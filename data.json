@@ -1,13 +1,22 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "month": {
-    "sent": 326,
+    "sent": 327,
     "replies": 1,
     "positive": 0,
     "followUps": 214,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-18",
+      "business": "Agape Medical Spa",
+      "city": "Chattanooga, TN",
+      "category": "salon",
+      "email": "agapemedspa1@gmail.com",
+      "note": "Established med spa, 680+ Booksy reviews 5.0, $$$, basic site + Booksy/Facebook booking, team of aestheticians, high demand in Chattanooga",
+      "status": "sent"
+    },
     {
       "date": "2026-12-17",
       "business": "Glowholic",
@@ -88,20 +97,11 @@
       "email": "solymarmedspa@gmail.com",
       "note": "RN-led by Marysol (21yr trauma RN), 46+ 5.0 reviews, JaneApp + site, injectables/lasers/weight loss, bilingual",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-14",
-      "business": "Laguna Med Spa",
-      "city": "Parker, CO",
-      "category": "salon",
-      "email": "info@lagunamedspa.net",
-      "note": "$$$ Parker CO, owner Crystal, long-standing clients, Morpheus8/CO2/memberships/team, solid reviews",
-      "status": "sent"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 214, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 215, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
