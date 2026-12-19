@@ -1,13 +1,58 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-20",
   "month": {
-    "sent": 327,
+    "sent": 332,
     "replies": 1,
     "positive": 0,
-    "followUps": 214,
+    "followUps": 215,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-20",
+      "business": "Fountain of Youth Med Spa Austin",
+      "city": "Bee Cave, TX",
+      "category": "salon",
+      "email": "beautiful@fountainofyouthmedspa.com",
+      "note": "144+ Vagaro 5.0 reviews, domain redirects to Vagaro, multiple services including Botox/fillers/PRP/weight loss, established Bee Cave presence",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-20",
+      "business": "Bodyscapes Med Spa",
+      "city": "Melbourne, FL",
+      "category": "salon",
+      "email": "info@bodyscapesmedspafl.com",
+      "note": "115 5.0 reviews, NP-led by Lisa Fischer, PatientNow booking + site, team including MD, established 2021 Melbourne",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-20",
+      "business": "Envy Me Aesthetics",
+      "city": "Tarpon Springs, FL",
+      "category": "salon",
+      "email": "envymeaesthetics@gmail.com",
+      "note": "80+ 5.0 reviews, PA-C Kalliope Freburg master injector, Aesthetic Record/Linktree booking, multi-location (Tarpon + New Port Richey)",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-20",
+      "business": "Fabutopia Medspa",
+      "city": "DeSoto, TX",
+      "category": "salon",
+      "email": "fabutopiamedspa@gmail.com",
+      "note": "63 Booksy 4.9 reviews, APRN Aquia Ward led, Booksy + site, weight loss/Semaglutide + aesthetics, founded 2023 Dallas area",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-20",
+      "business": "Angel Aesthetics Med Spa",
+      "city": "Orlando, FL",
+      "category": "salon",
+      "email": "angelaestheticsmedspa@gmail.com",
+      "note": "100+ 5.0 reviews, NP Natasha Cruz led, site aamedspas.com with consultation focus, injectables/lasers/Endolift Orlando",
+      "status": "sent"
+    },
     {
       "date": "2026-12-18",
       "business": "Agape Medical Spa",
@@ -52,56 +97,11 @@
       "email": "info@touchofsasstexas.com",
       "note": "60+ 5-star reviews, FNP-C owner Chrissy, multi-services (injectables/lasers/hormones/weight/IV), call-to-book site, established Permian Basin",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-15",
-      "business": "Dream Medspa",
-      "city": "Denver, CO",
-      "category": "salon",
-      "email": "denverdreammedspa@gmail.com",
-      "note": "200+ reviews 4.9, Vagaro + site, Morpheus8/IPL/injectables/PMU, established Cherry Creek area",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-15",
-      "business": "Advanced Medical Spa",
-      "city": "Peoria, AZ",
-      "category": "salon",
-      "email": "Advancedbeautyspallc@gmail.com",
-      "note": "Vagaro booking, body/laser/weight loss services, local presence + aesthetics training, growing",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-15",
-      "business": "Redbud Medical Spa",
-      "city": "Denver, CO",
-      "category": "salon",
-      "email": "service@redbudmedicalspa.com",
-      "note": "90+ reviews 4.7-4.9, RN providers (Tanna/Krista), injectables/facials, call/text booking focus",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-14",
-      "business": "Joslin Medical Spa",
-      "city": "Georgetown, TX",
-      "category": "salon",
-      "email": "info@joslinmedicalspa.com",
-      "note": "Boutique Georgetown TX, RN/NP team, 80+ yrs combined exp, Vagaro booking + basic site, injectables/RF/lasers + financing",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-14",
-      "business": "Solymar Med Spa",
-      "city": "San Antonio, TX",
-      "category": "salon",
-      "email": "solymarmedspa@gmail.com",
-      "note": "RN-led by Marysol (21yr trauma RN), 46+ 5.0 reviews, JaneApp + site, injectables/lasers/weight loss, bilingual",
-      "status": "sent"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 215, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 220, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
