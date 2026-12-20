@@ -1,13 +1,22 @@
 {
   "asOf": "2026-12-20",
   "month": {
-    "sent": 332,
+    "sent": 333,
     "replies": 1,
     "positive": 0,
     "followUps": 215,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-20",
+      "business": "Scottsdale Sculpt",
+      "city": "Scottsdale, AZ",
+      "category": "salon",
+      "email": "contactscottsdalesculpt@gmail.com",
+      "note": "MD-led by Dr. Jerry Fioramonti (40+ yrs), team for injectables/body contouring/lasers, Vagaro booking + basic site, Scottsdale presence, strong Groupon/Google feedback",
+      "status": "draft"
+    },
     {
       "date": "2026-12-20",
       "business": "Fountain of Youth Med Spa Austin",
@@ -101,7 +110,7 @@
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 220, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 221, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
