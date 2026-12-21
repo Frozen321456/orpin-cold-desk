@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-21",
   "month": {
     "sent": 333,
     "replies": 1,
@@ -9,13 +9,22 @@
   },
   "recent": [
     {
+      "date": "2026-12-21",
+      "business": "Reply Check",
+      "city": "N/A",
+      "category": "n/a",
+      "email": "N/A",
+      "note": "No new real client replies in last 7 days. Searched subjects like Quick question, Ideas for, Quick fix idea, etc. Ignored newsletters and automated.",
+      "status": "checked"
+    },
+    {
       "date": "2026-12-20",
       "business": "Scottsdale Sculpt",
       "city": "Scottsdale, AZ",
       "category": "salon",
       "email": "contactscottsdalesculpt@gmail.com",
       "note": "MD-led by Dr. Jerry Fioramonti (40+ yrs), team for injectables/body contouring/lasers, Vagaro booking + basic site, Scottsdale presence, strong Groupon/Google feedback",
-      "status": "draft"
+      "status": "sent"
     },
     {
       "date": "2026-12-20",
