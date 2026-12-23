@@ -1,13 +1,58 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "month": {
-    "sent": 335,
+    "sent": 339,
     "replies": 1,
     "positive": 0,
     "followUps": 215,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-23",
+      "business": "Reply Check",
+      "city": "N/A",
+      "category": "n/a",
+      "email": "N/A",
+      "note": "No new real client replies in last 7 days. Searched subjects like Quick question, Ideas for, Quick fix idea, Screenshot idea, etc. Ignored newsletters, GitHub notifications, LinkedIn, Daraz, and automated.",
+      "status": "checked"
+    },
+    {
+      "date": "2026-12-23",
+      "business": "Salon Serenity & Spa",
+      "city": "Chesterfield, MI",
+      "category": "salon",
+      "email": "salonserenityspa1@gmail.com",
+      "note": "Established salon + med spa (Botox/weight loss/injectables), Vagaro booking, older dated site by SpiderzWebDesign, active Facebook, Chesterfield presence",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-23",
+      "business": "Aegean Med Spa",
+      "city": "New Bern, NC",
+      "category": "salon",
+      "email": "hello@aegeanmedspa.com",
+      "note": "MD-led by Dr. Angelo Tellis (27+ yrs), team, Vagaro-powered site, advanced treatments (lipo/hormones/injectables), established New Bern",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-23",
+      "business": "Llantrisant Event Venue",
+      "city": "Tatamy, PA",
+      "category": "service",
+      "email": "amanda@llantrisanteventvenue.com",
+      "note": "Rustic wedding/event venue, 27+ reviews, Facebook-heavy for tours, site exists but booking/tour flow could be stronger, Tatamy PA",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-23",
+      "business": "RA Cooks Renovations",
+      "city": "Kettering, OH",
+      "category": "service",
+      "email": "inquiry@racooks.com",
+      "note": "Licensed design-build GC since 2008, NARI, showroom, 50-75 reviews, solid site but homepage could be more visual/mobile for high-ticket remodels",
+      "status": "sent"
+    },
     {
       "date": "2026-12-22",
       "business": "Reply Check",
@@ -25,128 +70,11 @@
       "email": "Info@joslinmedicalspa.com",
       "note": "140+ 5.0 reviews, team with 60-80+ years combined exp, affiliated with Thompson Plastic Surgery, Vagaro booking + site, injectables/lasers/wellness, established Georgetown presence",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-22",
-      "business": "Embody Beauty Medspa",
-      "city": "Sunrise, FL",
-      "category": "salon",
-      "email": "EmbodyBeautyMedspa@gmail.com",
-      "note": "NP-led (Elizabeth Brown FNP-BC), Vagaro booking, injectables/PRP/weight loss/IV, established Sunrise FL presence",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-21",
-      "business": "Reply Check",
-      "city": "N/A",
-      "category": "n/a",
-      "email": "N/A",
-      "note": "No new real client replies in last 7 days. Searched subjects like Quick question, Ideas for, Quick fix idea, etc. Ignored newsletters and automated.",
-      "status": "checked"
-    },
-    {
-      "date": "2026-12-20",
-      "business": "Scottsdale Sculpt",
-      "city": "Scottsdale, AZ",
-      "category": "salon",
-      "email": "contactscottsdalesculpt@gmail.com",
-      "note": "MD-led by Dr. Jerry Fioramonti (40+ yrs), team for injectables/body contouring/lasers, Vagaro booking + basic site, Scottsdale presence, strong Groupon/Google feedback",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-20",
-      "business": "Fountain of Youth Med Spa Austin",
-      "city": "Bee Cave, TX",
-      "category": "salon",
-      "email": "beautiful@fountainofyouthmedspa.com",
-      "note": "144+ Vagaro 5.0 reviews, domain redirects to Vagaro, multiple services including Botox/fillers/PRP/weight loss, established Bee Cave presence",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-20",
-      "business": "Bodyscapes Med Spa",
-      "city": "Melbourne, FL",
-      "category": "salon",
-      "email": "info@bodyscapesmedspafl.com",
-      "note": "115 5.0 reviews, NP-led by Lisa Fischer, PatientNow booking + site, team including MD, established 2021 Melbourne",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-20",
-      "business": "Envy Me Aesthetics",
-      "city": "Tarpon Springs, FL",
-      "category": "salon",
-      "email": "envymeaesthetics@gmail.com",
-      "note": "80+ 5.0 reviews, PA-C Kalliope Freburg master injector, Aesthetic Record/Linktree booking, multi-location (Tarpon + New Port Richey)",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-20",
-      "business": "Fabutopia Medspa",
-      "city": "DeSoto, TX",
-      "category": "salon",
-      "email": "fabutopiamedspa@gmail.com",
-      "note": "63 Booksy 4.9 reviews, APRN Aquia Ward led, Booksy + site, weight loss/Semaglutide + aesthetics, founded 2023 Dallas area",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-20",
-      "business": "Angel Aesthetics Med Spa",
-      "city": "Orlando, FL",
-      "category": "salon",
-      "email": "angelaestheticsmedspa@gmail.com",
-      "note": "100+ 5.0 reviews, NP Natasha Cruz led, site aamedspas.com with consultation focus, injectables/lasers/Endolift Orlando",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-18",
-      "business": "Agape Medical Spa",
-      "city": "Chattanooga, TN",
-      "category": "salon",
-      "email": "agapemedspa1@gmail.com",
-      "note": "Established med spa, 680+ Booksy reviews 5.0, $$$, basic site + Booksy/Facebook booking, team of aestheticians, high demand in Chattanooga",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-17",
-      "business": "Glowholic",
-      "city": "Fairfax, VA",
-      "category": "salon",
-      "email": "info@glowholic.com",
-      "note": "Awards for Best Facial/Esthetician, memberships, Korean treatments + XERF, site + Vagaro booking, established Fairfax demand",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-17",
-      "business": "Modern Skin Aesthetics & Wellness",
-      "city": "Webster, TX",
-      "category": "salon",
-      "email": "modernskinhtx@gmail.com",
-      "note": "MD/PA-C led, injectables/PRP/weight loss, Vagaro + site, Houston area presence",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-17",
-      "business": "Skin Savvy Medical Aesthetics",
-      "city": "Covington, WA",
-      "category": "salon",
-      "email": "injectorchic@gmail.com",
-      "note": "RN specialist 20+ yrs exp (Yamilena), Vagaro-only booking page, injectables/skincare in Sola studios, ~15 reviews",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-15",
-      "business": "Touch of Sass",
-      "city": "Midland, TX",
-      "category": "salon",
-      "email": "info@touchofsasstexas.com",
-      "note": "60+ 5-star reviews, FNP-C owner Chrissy, multi-services (injectables/lasers/hormones/weight/IV), call-to-book site, established Permian Basin",
-      "status": "sent"
     }
   ],
   "byCategory": [
-    { "name": "Service / Trades", "key": "service", "sent": 65, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 223, "replies": 0 },
+    { "name": "Service / Trades", "key": "service", "sent": 67, "replies": 1 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 225, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
