@@ -1,13 +1,58 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "month": {
-    "sent": 339,
+    "sent": 343,
     "replies": 1,
     "positive": 0,
     "followUps": 215,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-24",
+      "business": "Reply Check",
+      "city": "N/A",
+      "category": "n/a",
+      "email": "N/A",
+      "note": "No new real client replies in last 7 days. Searched subjects like Quick question, Ideas for, Quick fix idea, Screenshot idea, Re: versions. Ignored newsletters, GitHub notifications, LinkedIn, and automated.",
+      "status": "checked"
+    },
+    {
+      "date": "2026-12-24",
+      "business": "Aesthetics MedSpa",
+      "city": "Reno, NV",
+      "category": "salon",
+      "email": "support@aestheticsreno.com",
+      "note": "Established 14+ years, 150+ reviews, team, Vagaro booking (vagaro.com/aestheticsmedspa2) + separate site, injectables/lasers/body contouring/weight loss",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-24",
+      "business": "Precision Aesthetics & Wellness",
+      "city": "Prairieville, LA",
+      "category": "salon",
+      "email": "precisionaestheticsla@gmail.com",
+      "note": "60+ 4.9 reviews, team (facials, IPL, injectables, massage), Vagaro booking + thin site with contact form, Prairieville presence",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-24",
+      "business": "Greenland's Lodge",
+      "city": "Alexandria, PA",
+      "category": "service",
+      "email": "greenlandslodge@gmail.com",
+      "note": "Family-owned rustic wedding/event venue, 31 recommendations, Facebook active, site with contact form for tours, Alexandria PA",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-24",
+      "business": "Destiny Ranch Events",
+      "city": "Bushnell, FL",
+      "category": "service",
+      "email": "admin@destinyranchevents.com",
+      "note": "38-acre rustic barn venue, historic barn, clear packages, tour via form, Central Florida between Orlando/Tampa",
+      "status": "sent"
+    },
     {
       "date": "2026-12-23",
       "business": "Reply Check",
@@ -34,47 +79,11 @@
       "email": "hello@aegeanmedspa.com",
       "note": "MD-led by Dr. Angelo Tellis (27+ yrs), team, Vagaro-powered site, advanced treatments (lipo/hormones/injectables), established New Bern",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-23",
-      "business": "Llantrisant Event Venue",
-      "city": "Tatamy, PA",
-      "category": "service",
-      "email": "amanda@llantrisanteventvenue.com",
-      "note": "Rustic wedding/event venue, 27+ reviews, Facebook-heavy for tours, site exists but booking/tour flow could be stronger, Tatamy PA",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-23",
-      "business": "RA Cooks Renovations",
-      "city": "Kettering, OH",
-      "category": "service",
-      "email": "inquiry@racooks.com",
-      "note": "Licensed design-build GC since 2008, NARI, showroom, 50-75 reviews, solid site but homepage could be more visual/mobile for high-ticket remodels",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-22",
-      "business": "Reply Check",
-      "city": "N/A",
-      "category": "n/a",
-      "email": "N/A",
-      "note": "No new real client replies in last 7 days. Searched subjects like Quick question, Ideas for, Quick fix idea, screenshot, etc. Ignored newsletters, GitHub notifications, and automated.",
-      "status": "checked"
-    },
-    {
-      "date": "2026-12-22",
-      "business": "Joslin Medical Spa",
-      "city": "Georgetown, TX",
-      "category": "salon",
-      "email": "Info@joslinmedicalspa.com",
-      "note": "140+ 5.0 reviews, team with 60-80+ years combined exp, affiliated with Thompson Plastic Surgery, Vagaro booking + site, injectables/lasers/wellness, established Georgetown presence",
-      "status": "sent"
     }
   ],
   "byCategory": [
-    { "name": "Service / Trades", "key": "service", "sent": 67, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 225, "replies": 0 },
+    { "name": "Service / Trades", "key": "service", "sent": 69, "replies": 1 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 227, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
