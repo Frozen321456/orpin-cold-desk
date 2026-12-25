@@ -1,13 +1,58 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "month": {
-    "sent": 343,
+    "sent": 347,
     "replies": 1,
     "positive": 0,
     "followUps": 215,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-25",
+      "business": "Reply Check",
+      "city": "N/A",
+      "category": "n/a",
+      "email": "N/A",
+      "note": "No new real client replies in last 7 days. Searched subjects like Quick question, Ideas for, Quick thought, Re: versions. Ignored newsletters, GitHub notifications, LinkedIn, Patreon, and automated.",
+      "status": "checked"
+    },
+    {
+      "date": "2026-12-25",
+      "business": "Eden Med Spa",
+      "city": "Naples, FL",
+      "category": "salon",
+      "email": "edenspanaples@gmail.com",
+      "note": "Luxury med spa, team of 22, established 2020, advanced treatments (CoolPeel, RF microneedling, weight loss), Vagaro-powered site",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-25",
+      "business": "Med Therapy & Spa",
+      "city": "South Miami, FL",
+      "category": "salon",
+      "email": "medtherapyspa@gmail.com",
+      "note": "MD-led by Dr. Maria A. Ibanez, full services including primary care, weight loss, Botox, lasers, basic site, established",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-25",
+      "business": "Aesthetic District Med Spa",
+      "city": "Orlando, FL",
+      "category": "salon",
+      "email": "info@districtmedspa.com",
+      "note": "2 locations (Lake Nona & Winter Park), strong team, anti-aging/laser/injectables, established with reviews",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-25",
+      "business": "Forever Young Aesthetics",
+      "city": "Tampa, FL",
+      "category": "salon",
+      "email": "info@foreveryoungtampa.com",
+      "note": "2 locations, 177+ reviews, CRNA-led by Rick Young, injectables/lasers/microneedling, boutique medspa",
+      "status": "sent"
+    },
     {
       "date": "2026-12-24",
       "business": "Reply Check",
@@ -52,38 +97,11 @@
       "email": "admin@destinyranchevents.com",
       "note": "38-acre rustic barn venue, historic barn, clear packages, tour via form, Central Florida between Orlando/Tampa",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-23",
-      "business": "Reply Check",
-      "city": "N/A",
-      "category": "n/a",
-      "email": "N/A",
-      "note": "No new real client replies in last 7 days. Searched subjects like Quick question, Ideas for, Quick fix idea, Screenshot idea, etc. Ignored newsletters, GitHub notifications, LinkedIn, Daraz, and automated.",
-      "status": "checked"
-    },
-    {
-      "date": "2026-12-23",
-      "business": "Salon Serenity & Spa",
-      "city": "Chesterfield, MI",
-      "category": "salon",
-      "email": "salonserenityspa1@gmail.com",
-      "note": "Established salon + med spa (Botox/weight loss/injectables), Vagaro booking, older dated site by SpiderzWebDesign, active Facebook, Chesterfield presence",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-23",
-      "business": "Aegean Med Spa",
-      "city": "New Bern, NC",
-      "category": "salon",
-      "email": "hello@aegeanmedspa.com",
-      "note": "MD-led by Dr. Angelo Tellis (27+ yrs), team, Vagaro-powered site, advanced treatments (lipo/hormones/injectables), established New Bern",
-      "status": "sent"
     }
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 69, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 227, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 231, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
