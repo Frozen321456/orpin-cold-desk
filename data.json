@@ -1,13 +1,58 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-27",
   "month": {
-    "sent": 349,
+    "sent": 353,
     "replies": 1,
     "positive": 0,
     "followUps": 215,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-27",
+      "business": "Reply Check",
+      "city": "N/A",
+      "category": "n/a",
+      "email": "N/A",
+      "note": "No new real client replies in last 7 days. Searched subjects like Quick question, Quick fix idea, Screenshot idea, One thing missing, Re: versions. Ignored newsletters, GitHub notifications, LinkedIn, and automated.",
+      "status": "checked"
+    },
+    {
+      "date": "2026-12-27",
+      "business": "Isabella Medical Beauty",
+      "city": "Brownsville, TX",
+      "category": "salon",
+      "email": "isabellamedicalbeauty@gmail.com",
+      "note": "Full services (weight loss, HRT, Dysport, laser, body contouring), Vagaro booking, solid local presence, online leans on social/Facebook more than polished site",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-27",
+      "business": "Golden Glow Medical Spa",
+      "city": "Largo, FL",
+      "category": "salon",
+      "email": "info@goldenglowmedicalspa.com",
+      "note": "Physician-led (Dr. Mahajan) since 2009, 100+ reviews, full range injectables to CoolSculpting, site more informational with less prominent booking",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-27",
+      "business": "Marlou Colina Aesthetics",
+      "city": "The Woodlands, TX",
+      "category": "salon",
+      "email": "marlou.colina@yahoo.com",
+      "note": "Hair + skin + medical spa services, Vagaro booking, presence leans on booking tool and socials rather than unified site",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-27",
+      "business": "Homa Rejuvenation Center",
+      "city": "Altamonte Springs, FL",
+      "category": "salon",
+      "email": "shfard@homarejuvenation.com",
+      "note": "Boutique med spa, injectables/fillers/microneedling, Vagaro-heavy booking, owner-led (Shabnam Fard)",
+      "status": "sent"
+    },
     {
       "date": "2026-12-26",
       "business": "Reply Check",
@@ -38,7 +83,7 @@
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 69, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 233, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 237, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
