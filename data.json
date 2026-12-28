@@ -1,13 +1,40 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "month": {
-    "sent": 353,
+    "sent": 355,
     "replies": 1,
     "positive": 0,
     "followUps": 215,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-28",
+      "business": "Reply Check",
+      "city": "N/A",
+      "category": "n/a",
+      "email": "N/A",
+      "note": "No new real client replies in last 7 days. Searched subjects like Quick question, Quick fix idea, Screenshot idea, One thing missing, Re: versions. Ignored newsletters, GitHub notifications, LinkedIn, and automated.",
+      "status": "checked"
+    },
+    {
+      "date": "2026-12-28",
+      "business": "Joslin Medical Spa",
+      "city": "Georgetown, TX",
+      "category": "salon",
+      "email": "Info@joslinmedicalspa.com",
+      "note": "Team of RNs/NPs, 100+ reviews, affiliated with plastic surgery, full injectables/lasers, booking leans on Vagaro/phone while site is more informational",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-28",
+      "business": "Sydney Scarpino Aesthetics",
+      "city": "Parker, CO",
+      "category": "salon",
+      "email": "skingoals@scarpinoaesthetics.com",
+      "note": "Licensed aesthetician, Aerolase/Hydrafacial services, Vagaro booking, Squarespace site exists but booking not front-and-center for new clients",
+      "status": "sent"
+    },
     {
       "date": "2026-12-27",
       "business": "Reply Check",
@@ -83,7 +110,7 @@
   ],
   "byCategory": [
     { "name": "Service / Trades", "key": "service", "sent": 69, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 237, "replies": 0 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 239, "replies": 0 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
