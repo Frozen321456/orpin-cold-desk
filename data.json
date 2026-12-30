@@ -1,13 +1,49 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "month": {
-    "sent": 358,
+    "sent": 361,
     "replies": 2,
     "positive": 1,
     "followUps": 215,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-30",
+      "business": "Reply Check",
+      "city": "N/A",
+      "category": "n/a",
+      "email": "N/A",
+      "note": "No new real client replies since last check. Sydney Scarpino Aesthetics (skingoals@scarpinoaesthetics.com) positive reply from 2026-12-28 already handled with screenshot. Ignored Payoneer, newsletters, automated.",
+      "status": "checked"
+    },
+    {
+      "date": "2026-12-30",
+      "business": "NÅTIV Aesthetics & Co.",
+      "city": "Centennial, CO",
+      "category": "salon",
+      "email": "Info@nativspa.com",
+      "note": "Physician oversight (Dr. David Wiebe), founder Laura Anderson Master Injector, team of specialists, Vagaro booking + Linktree while main site has services but booking one step removed for new clients",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-30",
+      "business": "Artistry Aesthetics",
+      "city": "Thornton, CO",
+      "category": "salon",
+      "email": "rochelle@artistryaesthetics.beauty",
+      "note": "RN-led by Rochelle Silverman, 71 Google reviews, Vagaro booking, site exists but booking not front-and-center for new clients ready after reviews",
+      "status": "sent"
+    },
+    {
+      "date": "2026-12-30",
+      "business": "Garcia Remodeling",
+      "city": "San Antonio, TX",
+      "category": "service",
+      "email": "Info@garciaremodeling.co",
+      "note": "32+ 5-star Google reviews, 15 years experience, licensed/insured, locally owned, site has services but free estimate form not as prominent for mobile visitors ready to request quote",
+      "status": "sent"
+    },
     {
       "date": "2026-12-29",
       "business": "Reply Check",
@@ -43,38 +79,11 @@
       "email": "members@clubinject.com",
       "note": "Membership-based multi-state chain (San Diego + others), high volume injectables, Vagaro, site splits membership join and booking for first-timers",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-28",
-      "business": "Reply Check",
-      "city": "N/A",
-      "category": "n/a",
-      "email": "N/A",
-      "note": "No new real client replies in last 7 days. Searched subjects like Quick question, Quick fix idea, Screenshot idea, One thing missing, Re: versions. Ignored newsletters, GitHub notifications, LinkedIn, and automated.",
-      "status": "checked"
-    },
-    {
-      "date": "2026-12-28",
-      "business": "Joslin Medical Spa",
-      "city": "Georgetown, TX",
-      "category": "salon",
-      "email": "Info@joslinmedicalspa.com",
-      "note": "Team of RNs/NPs, 100+ reviews, affiliated with plastic surgery, full injectables/lasers, booking leans on Vagaro/phone while site is more informational",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-28",
-      "business": "Sydney Scarpino Aesthetics",
-      "city": "Parker, CO",
-      "category": "salon",
-      "email": "skingoals@scarpinoaesthetics.com",
-      "note": "Licensed aesthetician, Aerolase/Hydrafacial services, Vagaro booking, Squarespace site exists but booking not front-and-center for new clients",
-      "status": "sent"
     }
   ],
   "byCategory": [
-    { "name": "Service / Trades", "key": "service", "sent": 69, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 242, "replies": 1 },
+    { "name": "Service / Trades", "key": "service", "sent": 70, "replies": 1 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 244, "replies": 1 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
