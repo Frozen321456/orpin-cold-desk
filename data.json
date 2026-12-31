@@ -1,13 +1,49 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "month": {
-    "sent": 361,
+    "sent": 364,
     "replies": 2,
     "positive": 1,
     "followUps": 215,
     "deals": 0
   },
   "recent": [
+    {
+      "date": "2026-12-31",
+      "business": "Reply Check",
+      "city": "N/A",
+      "category": "n/a",
+      "email": "N/A",
+      "note": "No new real client replies in last 7 days. Sydney Scarpino Aesthetics (skingoals@scarpinoaesthetics.com) positive reply from 2026-12-28 already handled with screenshot. Ignored Payoneer, newsletters, automated.",
+      "status": "checked"
+    },
+    {
+      "date": "2026-12-31",
+      "business": "Advanced Medical Spa",
+      "city": "Peoria, AZ",
+      "category": "salon",
+      "email": "Advancedbeautyspallc@gmail.com",
+      "note": "Team of licensed estheticians, RNs, board-certified physicians, Vagaro booking + basic site at advancedmedicalspa.org, contact form, services include laser, injectables, weight loss, TRT; booking not front-and-center for new clients",
+      "status": "drafted"
+    },
+    {
+      "date": "2026-12-31",
+      "business": "Sonoran Aesthetics & Wellness",
+      "city": "Phoenix, AZ",
+      "category": "salon",
+      "email": "contact@sonoranaesthetics.com",
+      "note": "FNP-C injector (Lisa Robbins), team, Vagaro booking, site exists but booking one step removed; positive client reviews on Vagaro",
+      "status": "drafted"
+    },
+    {
+      "date": "2026-12-31",
+      "business": "Remodel Pro Colorado",
+      "city": "Arvada, CO",
+      "category": "service",
+      "email": "remodelprocolorado@gmail.com",
+      "note": "Family & veteran-owned, 17 years experience, 21 Google reviews (4.8), licensed, free estimate form present but not as prominent on mobile for visitors ready to request quote after reviews",
+      "status": "drafted"
+    },
     {
       "date": "2026-12-30",
       "business": "Reply Check",
@@ -43,47 +79,11 @@
       "email": "Info@garciaremodeling.co",
       "note": "32+ 5-star Google reviews, 15 years experience, licensed/insured, locally owned, site has services but free estimate form not as prominent for mobile visitors ready to request quote",
       "status": "sent"
-    },
-    {
-      "date": "2026-12-29",
-      "business": "Reply Check",
-      "city": "N/A",
-      "category": "n/a",
-      "email": "N/A",
-      "note": "1 real client reply: Sydney Scarpino Aesthetics (skingoals@scarpinoaesthetics.com) on 2026-12-28 — positive, “Yes! Would love to see it!!”. Screenshot already sent. No other real human replies in last 7 days. Ignored Payoneer, newsletters, automated.",
-      "status": "checked"
-    },
-    {
-      "date": "2026-12-29",
-      "business": "True Derm MedSpa",
-      "city": "Aurora, CO",
-      "category": "salon",
-      "email": "info@tdmspa.com",
-      "note": "118 Google reviews, esthetician-led (Alex) with physician oversight, Vagaro booking, Wix site + Linktree, services and book button not tightly unified for new clients",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-29",
-      "business": "R Med+Spa Durango",
-      "city": "Durango, CO",
-      "category": "salon",
-      "email": "rmedspa@icloud.com",
-      "note": "Physician-led (Dr. Brian Rike, DO) since 2022, 32 Google reviews, Sciton lasers/Halo/BBL, Vagaro booking while main site is polished but booking one step removed",
-      "status": "sent"
-    },
-    {
-      "date": "2026-12-29",
-      "business": "ClubInject",
-      "city": "San Diego, CA (multi-location)",
-      "category": "salon",
-      "email": "members@clubinject.com",
-      "note": "Membership-based multi-state chain (San Diego + others), high volume injectables, Vagaro, site splits membership join and booking for first-timers",
-      "status": "sent"
     }
   ],
   "byCategory": [
-    { "name": "Service / Trades", "key": "service", "sent": 70, "replies": 1 },
-    { "name": "Salon / Barber", "key": "salon", "sent": 244, "replies": 1 },
+    { "name": "Service / Trades", "key": "service", "sent": 71, "replies": 1 },
+    { "name": "Salon / Barber", "key": "salon", "sent": 246, "replies": 1 },
     { "name": "Restaurant / Food", "key": "rest", "sent": 26, "replies": 0 },
     { "name": "E-commerce / Retail", "key": "ecom", "sent": 6, "replies": 0 },
     { "name": "Professional", "key": "pro", "sent": 16, "replies": 0 }
